@@ -1,0 +1,8 @@
+{
+  "name": "Solaris Drift",
+  "description": "Original 3D WebGL2 raymarched canyon flight game featuring procedural megastructure sectors, interactive energy gates, pulse weaponry, craft hangar upgrades, and synthesized audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
